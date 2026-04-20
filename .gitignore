@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# User- and machine-specific files
+*.user
+*.suo
+.vs/
+
+# Local secrets/config overrides
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Logs and temp files
+*.log
+*.tmp
+TestResults/
